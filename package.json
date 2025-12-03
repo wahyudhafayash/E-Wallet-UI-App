@@ -1,0 +1,34 @@
+{
+  "name": "e-wallet-ui-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "devDependencies": {
+    "@egoist/tailwindcss-icons": "^1.9.0",
+    "@iconify-json/material-symbols": "^1.2.48",
+    "browser-sync": "^3.0.4",
+    "concurrently": "^9.2.1",
+    "prettier": "^3.7.4",
+    "prettier-plugin-tailwindcss": "^0.7.2",
+    "tailwindcss": "^4.1.17"
+  },
+  "scripts": {
+    "dev": "concurrently \"browser-sync start --server dist --files dist --port 3000\" \"npx tailwindcss -i src/input.css -o dist/assets/css/main.css --watch\" ",
+    "build": "npx tailwindcss -i src/input.css -o dist/assets/css/main.css --minify"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wahyudhafayash/E-Wallet-UI-App.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/wahyudhafayash/E-Wallet-UI-App/issues"
+  },
+  "homepage": "https://github.com/wahyudhafayash/E-Wallet-UI-App#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.17"
+  }
+}
